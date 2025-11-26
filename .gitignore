@@ -205,3 +205,106 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+.idea
+.roomodes
+
+# ============================================================================
+# Fine-tuning Project Specific Files (本项目生成的文件)
+# ============================================================================
+
+# Model files (from config.py: models/base_model/)
+models/base_model/
+
+# Training outputs (from config.py: output/)
+output/checkpoints/
+output/eval_results/
+final_model/
+
+# Training logs (from config.py: logs/)
+logs/
+
+# Data directories (from config.py: data/)
+data/raw/
+data/processed/
+data/*.jsonl
+data/*.json
+
+# Evaluation results (from evaluate.py, failure_analysis.py, business_scenarios.py)
+baseline_metrics.json
+baseline_predictions.json
+business_scenarios_results.json
+worst_cases.json
+failure_stats.json
+eval_metrics.json
+base_predictions.json
+finetuned_predictions.json
+
+# ============================================================================
+# General Fine-tuning Files (通用微调项目可能生成的大文件)
+# ============================================================================
+
+# Model checkpoints and weights
+checkpoint-*/
+saved_models/
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+
+# Hugging Face cache
+.cache/
+huggingface/
+hub/
+transformers_cache/
+
+# Training logs and tracking
+runs/
+wandb/
+tensorboard/
+tensorboard_logs/
+mlruns/
+*.log
+
+# Large dataset files
+datasets/
+*.csv
+*.parquet
+*.arrow
+*.feather
+
+# Tokenizer files
+tokenizer/
+tokenizers/
+*.model
+*.vocab
+
+# Serialized objects
+*.pkl
+*.pickle
+
+# PEFT/LoRA adapter files
+adapter_config.json
+adapter_model.bin
+adapter_model.safetensors
+
+# Evaluation outputs
+eval_results/
+predictions/
+
+# Generation outputs
+generated/
+generation_outputs/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
